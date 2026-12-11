@@ -1,3 +1,11 @@
+> [!NOTE]
+> **This fork is no longer maintained and is kept for reference.** Its code has not changed since MITRE's last commit in August 2024.
+> Similar functionality now lives in the reinforcement-learning environments of an independent SimFire rewrite
+> ([`python/simfire/rl/`](https://github.com/cameronhilton/simfire/tree/v3/python/simfire/rl) on the `v3` branch of
+> `cameronhilton/simfire`): a Gymnasium environment for one resource and a PettingZoo parallel environment for several,
+> with no RLlib dependency. That rewrite is not a MITRE release and is not affiliated with or endorsed by MITRE.
+> The original MITRE README follows unchanged; the code, credits and license below are MITRE's.
+
 # SimHarness -  Reinforcement Learning for Wildfire Mitigation in Simulated Disaster Environments
 
 SimHarness is a Python-based harness that wraps a [SimFire](https://github.com/mitrefireline/simfire/tree/main)
